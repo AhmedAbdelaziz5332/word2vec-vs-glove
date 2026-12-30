@@ -27,7 +27,7 @@ Nearest neighbours show the same pattern. For "football", Word2Vec gives `league
 
 ## Data
 
-2,225 documents with a binary label, loaded from `df_file.csv` (not included in this repository - the notebook reads it from `Downloads/Compressed/df_file.csv`). The corpus vocabulary after preprocessing is 17,664 words for Word2Vec; GloVe covers 400,000.
+2,225 documents with a binary label, loaded from `df_file.csv` (included in this repository at `df_file.csv`). The corpus vocabulary after preprocessing is 17,664 words for Word2Vec; GloVe covers 400,000.
 
 ## Steps
 
