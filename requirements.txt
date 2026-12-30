@@ -1,0 +1,7 @@
+pandas
+numpy
+gensim
+nltk
+scikit-learn
+matplotlib
+jupyter
